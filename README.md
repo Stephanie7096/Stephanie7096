@@ -1,69 +1,56 @@
 ## 💡 About Me
+Former **accountant and auditor**, now a cybersecurity and networking student with **professional cybersecurity experience in the Canadian public sector**.
 
-I’m a **former Accountant** who took a bold step into the world of **Cybersecurity and Networking** — driven by curiosity, discipline, and a passion for protecting systems and people.  
-With my background in finance, I bring precision and an analytical mindset to everything I do.  
-Now I’m a cybersecurity and networking student focused on building practical expertise in secure networks, Windows and Linux environments, Active Directory, vulnerability management, and security operations.
+I have worked on vulnerability management, phishing analysis, incident response, and threat and risk assessments. My audit background helps me assess risks, document clearly, and explain technical issues to non-technical people.
 
-Outside of tech, I love **cooking, reading, and spending time with my family** — they keep me grounded and motivated to keep learning every day.  
+Outside of tech, I enjoy cooking, reading, and spending time with my family.
 
----
+## 📌 Featured Project
+**[Multi-Site OSPF Lab with Link Failover](https://github.com/Stephanie7096/multi-site-ospf-lab)**
+A three-site network in Cisco Packet Tracer that stays connected when a link fails.
 
-## 🚀 What I’m Working On
+## 🚀 What I'm Working On
+- Building and documenting networking labs
+- Strengthening my Windows Server, Active Directory, and Linux skills
+- Preparing for Microsoft security and cloud certifications
 
-- Building and troubleshooting networking labs with Cisco Packet Tracer
-- Strengthening Windows Server and Active Directory administration skills
-- Developing practical Linux administration and security skills
-- Practicing vulnerability management, endpoint security, and incident response concepts
-- Documenting hands-on cybersecurity and networking projects on GitHub
-- Continuously improving technical communication, troubleshooting, and security analysis skills
+## 🎓 Education & Certifications
+- MBA
+- Google Cybersecurity Certificate
+- College studies in cybersecurity and networking (in progress)
 
 ---
 
 ## 🧰 Skills & Tools
 
-### 🖥️ Networking & Security
-[![Cisco Packet Tracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?logo=cisco&logoColor=white)](https://www.netacad.com/courses/packet-tracer)
-[![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?logo=wireshark&logoColor=white)](https://www.wireshark.org/)
-[![Snort](https://img.shields.io/badge/Snort-EF3E42?logo=snort&logoColor=white)](https://www.snort.org/)
-[![Zeek](https://img.shields.io/badge/Zeek-333333?logo=security&logoColor=white)](https://zeek.org/)
-[![Nmap](https://img.shields.io/badge/Nmap-2E8B57?logo=linux&logoColor=white)](https://nmap.org/)
-[![Firewall](https://img.shields.io/badge/Firewalls-444444?logo=fortinet&logoColor=white)](https://www.fortinet.com/)
+### 💼 Professional experience
+![Nessus](https://img.shields.io/badge/Nessus-00A67E) ![Microsoft Intune](https://img.shields.io/badge/Microsoft%20Intune-0078D4) ![SentinelOne](https://img.shields.io/badge/SentinelOne-6B0AEA) ![Microsoft SCCM](https://img.shields.io/badge/Microsoft%20SCCM-5E5E5E)
 
----
+- Vulnerability scanning and remediation
+- Endpoint management and patch management
+- Phishing analysis and incident response
+- IT ticketing and remote user support
 
-### 🐧 Operating Systems
-[![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?logo=kalilinux&logoColor=white)](https://www.kali.org/)
-[![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=white)](https://ubuntu.com/)
-[![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?logo=windows&logoColor=white)](https://learn.microsoft.com/en-us/windows-server/)
+### 🧪 Hands-on labs (TryHackMe and college)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7) ![Nmap](https://img.shields.io/badge/Nmap-2E8B57) ![Snort](https://img.shields.io/badge/Snort-EF3E42) ![Zeek](https://img.shields.io/badge/Zeek-333333) ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633) ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7) ![Firewalls](https://img.shields.io/badge/Firewalls-444444)
 
----
+### 🖥️ Operating systems and virtualization
+![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D4) ![Debian](https://img.shields.io/badge/Debian-A81D33) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420) ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94) ![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61)
 
-### 🧠 Cybersecurity Tools
-[![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?logo=burpsuite&logoColor=white)](https://portswigger.net/burp)
-[![OpenPGP](https://img.shields.io/badge/OpenPGP-0099CC?logo=gnuprivacyguard&logoColor=white)](https://www.openpgp.org/)
-[![SFTP](https://img.shields.io/badge/SFTP/FTP-0A66C2?logo=files&logoColor=white)](https://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol)
-[![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?logo=virtualbox&logoColor=white)](https://www.virtualbox.org/)
-[![Azure](https://img.shields.io/badge/Azure_Cloud-0078D4?logo=microsoftazure&logoColor=white)](https://azure.microsoft.com/)
-
----
-
-## 🎯 My Mission
-
-To become a **trusted cybersecurity professional** who helps secure systems, educates others, and builds safer digital environments.  
-I believe in **continuous learning**, **collaboration**, and using technology to make a positive impact.  
+## 🎯 My Goal
+To grow into a **trusted cybersecurity professional** who secures systems and helps people work safely online. I am building hands-on experience across networking, systems administration, and security operations.
 
 ---
 
 ## 🌍 Beyond Tech
-
-When I’m not studying or setting up labs, I enjoy:
-- 🍳 Cooking African dishes  
-- 📚 Reading inspiring books  
-- 💞 Spending quality time with my family  
+When I'm not studying or building labs, I enjoy:
+- 🍳 Cooking African dishes
+- 📚 Reading
+- 💞 Spending time with my family
 
 ---
 
-## 💬 Let’s Connect
+## 💬 Let's Connect
+I'm always happy to talk about cybersecurity and networking.
+📫 Connect with me on [LinkedIn][www.linkedin.com/in/stephanie-tchulap](https://www.linkedin.com/in/stephanie-tchulap/)
 
-I love meeting people passionate about **cybersecurity and networking**.  
-📫 Reach me here or connect with me on [linkedln](#) — always open to learning and collaboration!

@@ -52,5 +52,5 @@ When I'm not studying or building labs, I enjoy:
 
 ## 💬 Let's Connect
 I'm always happy to talk about cybersecurity and networking.
-📫 Connect with me on [LinkedIn][www.linkedin.com/in/stephanie-tchulap](https://www.linkedin.com/in/stephanie-tchulap/)
+📫Connect with me on [LinkedIn](https://www.linkedin.com/in/stephanie-tchulap/) or visit [my portfolio](https://sites.google.com/view/stephanie-tchulap/home)
 
